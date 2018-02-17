@@ -7,6 +7,8 @@ OnMapReady() method code snippet
 
 
 Output
+
+
 ![](https://github.com/spriyankag/ICP-5/blob/master/Documentation/Emulator%20output.png)
 
 
